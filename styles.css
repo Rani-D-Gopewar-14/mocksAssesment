@@ -1,0 +1,46 @@
+body {
+    font-family: 'Georgia', serif;
+    text-align: center;
+    padding: 50px;
+    background-color: #f0f8ff; /* Alice Blue */
+}
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+h1 {
+    color: #3f51b5; /* Indigo */
+}
+#flip-result {
+    font-size: 2.5em;
+    margin: 20px 0;
+    padding: 15px;
+    border: 2px dashed #9fa8da;
+    border-radius: 8px;
+    min-height: 50px;
+    font-weight: bold;
+}
+button {
+    padding: 15px 30px;
+    background-color: #ffc107; 
+    color: #333;
+    border: none;
+    border-radius: 50px; 
+    font-size: 1.3em;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+button:hover {
+    background-color: #ffa000; 
+    transform: translateY(-2px);
+}
+.heads-color { 
+    color: green; 
+}
+.tails-color { 
+    color: orange; 
+}
